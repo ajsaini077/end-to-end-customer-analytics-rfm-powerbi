@@ -73,6 +73,6 @@ https://github.com/ajsaini077/end-to-end-customer-analytics-rfm-powerbi/raw/main
 ## Repository Structure
 
 ```text
-├── BrambleWick Gifting Analytics/   # SQL scripts, Python notebooks, and Power BI (.pbix) files
+├── BrambleWick Gifting Analytics/   # Power BI (.pbix) files
 ├── Preview/                         # Dashboard screenshots and walkthrough demo video
 └── README.md                        # Project documentation
